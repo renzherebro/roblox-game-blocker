@@ -41,7 +41,8 @@ Here's what happens:
 
 ## 📸 Screenshots
 
-<img width="960" height="636" alt="image" src="https://github.com/user-attachments/assets/c3e765bc-2f79-4284-95e8-1258a53469c4" />
+<img width="717" height="547" alt="image" src="https://github.com/user-attachments/assets/bb07fefa-234d-4cc9-bc11-f56855693b40" />
+
 
 <img width="717" height="543" alt="image" src="https://github.com/user-attachments/assets/606091d5-14b5-4d93-9889-183e9c870284" />
 
