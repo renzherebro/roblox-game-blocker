@@ -44,6 +44,7 @@ Here's what happens:
 <img width="717" height="547" alt="image" src="https://github.com/user-attachments/assets/bb07fefa-234d-4cc9-bc11-f56855693b40" />
 
 
+
 <img width="717" height="543" alt="image" src="https://github.com/user-attachments/assets/606091d5-14b5-4d93-9889-183e9c870284" />
 
 ---
@@ -58,7 +59,6 @@ Here's what happens:
 4. Create your password when prompted.
 5. Start adding games to your blocklist.
 
-Python is not required when using the prebuilt executable.
 
 ### Option 2 — Build From Source
 
